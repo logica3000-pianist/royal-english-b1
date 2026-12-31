@@ -1,32 +1,12 @@
 # Royal English B1
+British English for one-to-one lessons · Prof. Rodrigo Bastos Ferreira
 
-**The British English Method**
+[Open the course](https://logica3000-pianist.github.io/royal-english-b1/)
 
-**Author: prof Rodrigo Bastos Ferreira**
+Use **Grammar** to find a topic, **Listen** for recordings, and **My work** to export a backup before changing devices. Your teacher leads the conversation studio in each unit.
 
-## Open the course
+Student edition. Work is saved in this browser. Audio practice with your microphone is optional and stays on your device. Download your take before leaving a lesson.
 
-**[Launch Royal English B1](https://logica3000-pianist.github.io/royal-english-b1/)**
+[Download the student book](https://logica3000-pianist.github.io/royal-english-b1/Royal_English_B1.pdf)
 
-**[Download the complete 635-page book](https://logica3000-pianist.github.io/royal-english-b1/Royal_English_B1.pdf)**
-
-Ten complete units with 40 lesson pages per unit, entirely in English.
-
-- Part A: original reading articles, British listening and exercises.
-- Part B: vocabulary, grammar, general English and business English practice.
-- Part C: writing, tips, models and exercises.
-
-400 lesson pages, 1,273 activities, 30 British recordings with subtitles, 20 contextual photographs across 113 lesson image placements, complete answer keys, browser progress/writing storage, full-course search and backup export/import.
-
-The book includes 400 lesson pages plus front matter, listening scripts, credits and the final answer key. Listening links in the book open the matching public online lesson.
-
-## Complete source and assets
-
-The course is preserved in two complete, versioned packages:
-
-- `royal-english-core.zip`: HTML, JavaScript, CSS, all ten course units, photographs, fonts, credits and the complete PDF.
-- `royal-english-listening.zip`: all 30 MP3 recordings and synchronised subtitle files.
-
-Extract both packages into the same directory to obtain the complete static application. The GitHub Pages workflow extracts and publishes all files automatically; learners receive ordinary fast-loading static pages and audio files.
-
-Audio uses synthetic British English narration. Writing models are suggested responses, rather than automatic assessments. Image and font credits are included. Learner work stays in the browser unless the learner exports a backup.
+GitHub Pages extracts the core and listening packages into the same folder.
